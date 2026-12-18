@@ -1,10 +1,10 @@
-# Login System
+# Sistema de Login
 
-**A modern authentication interface.**
+**Uma interface moderna de autenticação.**
 
-A login and registration system built to explore frontend development, backend integration and user authentication.
+Um sistema de login e cadastro desenvolvido para explorar o desenvolvimento frontend, a integração com backend e a autenticação de usuários.
 
-### Stack
+### Tecnologias
 
 <p>
   <img src="https://img.shields.io/badge/Java-242424?style=flat-square&logo=openjdk&logoColor=white">
@@ -15,26 +15,18 @@ A login and registration system built to explore frontend development, backend i
   <img src="https://img.shields.io/badge/JavaScript-242424?style=flat-square&logo=javascript&logoColor=white">
 </p>
 
-### Features
+### Funcionalidades
 
-- User registration
-- User login
-- Input validation
-- Database integration
-- Authentication system
+- Cadastro de usuários
+- Login de usuários
+- Validação de campos
+- Integração com banco de dados
+- Sistema de autenticação
 
-### Project Structure
+### Sobre
 
-```text
-├── frontend/
-├── backend/
-└── data/
-```
-
-### About
-
-Personal project developed by **Roque Ferreira** to practice modern web development and Java backend engineering.
+Projeto pessoal desenvolvido por **Roque Ferreira** com o objetivo de praticar desenvolvimento web moderno e engenharia de backend com Java.
 
 ---
 
-<sub>Built with Java & passion for software development.</sub>
+<sub>Desenvolvido com Java e paixão por tecnologia.</sub>
